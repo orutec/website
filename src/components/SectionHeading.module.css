@@ -1,0 +1,13 @@
+.heading {
+  max-width: 40rem;
+  margin-bottom: var(--or-space-7);
+}
+
+.eyebrow {
+  color: var(--or-color-primary-dark);
+  font-weight: var(--or-font-weight-semibold);
+}
+
+.description {
+  color: var(--or-color-muted);
+}

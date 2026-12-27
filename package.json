@@ -1,0 +1,44 @@
+{
+  "name": "orutec-website",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "prettier": "@orutec/config/prettier",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "next typegen && tsc --noEmit",
+    "lint": "eslint .",
+    "check": "node scripts/check-messages.mjs && node scripts/check-breakpoints.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "verify": "pnpm format:check && pnpm check && pnpm typecheck && pnpm lint && pnpm build"
+  },
+  "dependencies": {
+    "@orutec/ui": "file:vendor/orutec-ui-0.1.0.tgz",
+    "next": "^16.5.2",
+    "next-intl": "^4.17.5",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.0",
+    "@next/eslint-plugin-next": "^16.5.0",
+    "@orutec/config": "file:vendor/orutec-config-0.1.0.tgz",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "eslint": "^10.0.0",
+    "eslint-config-prettier": "^10.0.0",
+    "eslint-plugin-react-hooks": "^7.1.0",
+    "globals": "^17.0.0",
+    "prettier": "^3.6.0",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.56.0"
+  },
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22.13"
+  }
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Mesma geometria de LogoMark em @orutec/ui, sobre fundo navy. -->
+  <rect width="32" height="32" rx="6" fill="#0B1220"/>
+  <g transform="translate(4 4) scale(.75)">
+    <path fill="#FFFFFF" d="M15 2v7h-2a4 4 0 0 0-4 4v2H2v-2A11 11 0 0 1 13 2zM2 17h7v2a4 4 0 0 0 4 4h2v7h-2A11 11 0 0 1 2 19zM23 17h7v2a11 11 0 0 1-11 11h-2v-7h2a4 4 0 0 0 4-4z"/>
+    <path fill="#2563EB" d="M17 2h13v13H17z"/>
+  </g>
+</svg>

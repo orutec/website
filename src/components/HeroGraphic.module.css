@@ -1,0 +1,40 @@
+.graphic {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.panel {
+  fill: var(--or-color-navy);
+}
+
+.dot {
+  fill: var(--or-color-navy-border);
+}
+
+.wire {
+  fill: none;
+  stroke: var(--or-color-on-navy-accent);
+  stroke-width: 1.5;
+}
+
+.core {
+  fill: var(--or-color-on-navy);
+}
+
+.accent {
+  fill: var(--or-color-primary);
+}
+
+.module {
+  fill: var(--or-color-navy-raised);
+  stroke: var(--or-color-navy-border);
+}
+
+.glyph {
+  fill: none;
+  stroke: var(--or-color-on-navy-accent);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

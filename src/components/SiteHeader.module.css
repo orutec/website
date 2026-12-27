@@ -1,0 +1,46 @@
+.brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  text-decoration: none;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  font-size: var(--or-font-size-md);
+  font-weight: var(--or-font-weight-medium);
+  text-decoration: none;
+}
+
+.link:hover {
+  color: var(--or-color-primary-dark);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--or-space-3);
+}
+
+@media (min-width: 64rem) {
+  .list {
+    flex-direction: row;
+    gap: var(--or-space-5);
+  }
+
+  .link {
+    font-size: var(--or-font-size-sm);
+  }
+}

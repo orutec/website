@@ -1,0 +1,4 @@
+.body {
+  font-size: var(--or-font-size-xl);
+  line-height: var(--or-line-height-normal);
+}

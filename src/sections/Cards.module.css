@@ -1,0 +1,40 @@
+.grid {
+  display: grid;
+  gap: var(--or-space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.grid + .grid {
+  margin-top: var(--or-space-7);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--or-space-3);
+  padding: var(--or-space-5);
+  border: 1px solid var(--or-color-border);
+  border-radius: var(--or-radius-lg);
+  background: var(--or-color-background);
+  overflow-wrap: break-word;
+}
+
+.icon {
+  margin-bottom: var(--or-space-3);
+  color: var(--or-color-primary);
+}
+
+@media (min-width: 40rem) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 64rem) {
+  .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

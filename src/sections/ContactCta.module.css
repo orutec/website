@@ -1,0 +1,25 @@
+.panel {
+  padding: var(--or-space-7) var(--or-space-5);
+  border-radius: var(--or-radius-lg);
+  background: var(--or-color-primary-dark);
+  color: var(--or-color-background);
+  text-align: center;
+}
+
+.panel :focus-visible {
+  outline-color: var(--or-color-background);
+}
+
+.description {
+  max-width: 34rem;
+}
+
+.email {
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 48rem) {
+  .panel {
+    padding: var(--or-space-8);
+  }
+}

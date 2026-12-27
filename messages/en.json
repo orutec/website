@@ -1,0 +1,153 @@
+{
+  "Metadata": {
+    "homeTitle": "ORUTEC | Digital products, integrations and automation",
+    "homeDescription": "ORUTEC builds digital products, systems and integrations that streamline processes and help businesses grow.",
+    "privacyTitle": "Privacy policy | ORUTEC",
+    "privacyDescription": "How ORUTEC handles the data of people who visit this site or get in touch.",
+    "ogAlt": "ORUTEC: technology that turns ideas into solutions"
+  },
+  "Common": { "skipToContent": "Skip to content" },
+  "Header": {
+    "navLabel": "Main navigation",
+    "homeLink": "ORUTEC home page",
+    "home": "Home",
+    "solutions": "Solutions",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact",
+    "cta": "Get in touch",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "LanguageSwitcher": { "label": "Language" },
+  "Hero": {
+    "title": "Technology that turns ideas into solutions.",
+    "description": "We build digital products, systems and integrations that streamline processes and help businesses grow.",
+    "primary": "Explore our solutions",
+    "secondary": "Talk to us"
+  },
+  "Solutions": {
+    "eyebrow": "Solutions",
+    "title": "A portfolio built to grow",
+    "description": "These are the areas our digital products focus on.",
+    "categories": {
+      "saas": {
+        "title": "SaaS applications",
+        "description": "Web-based software that we maintain and keep improving."
+      },
+      "automation": {
+        "title": "Process automation",
+        "description": "Workflows that handle repetitive tasks with less manual effort."
+      },
+      "integrations": {
+        "title": "System integrations",
+        "description": "Data flowing between platforms that used to work in silos."
+      },
+      "tools": {
+        "title": "Digital tools",
+        "description": "Focused utilities that solve one specific problem well."
+      }
+    },
+    "products": {}
+  },
+  "Services": {
+    "eyebrow": "Services",
+    "title": "We also build alongside you",
+    "items": {
+      "development": {
+        "title": "Software development",
+        "description": "Systems and applications shaped around the needs of each business."
+      },
+      "integrations": {
+        "title": "Integrations",
+        "description": "Connecting platforms, APIs and systems so operations flow better."
+      },
+      "automation": {
+        "title": "Automation",
+        "description": "Automating tasks and processes to cut manual work and boost efficiency."
+      },
+      "consulting": {
+        "title": "Technology consulting",
+        "description": "Technical guidance on choosing, designing and evolving digital solutions."
+      }
+    }
+  },
+  "Principles": {
+    "title": "How we work",
+    "items": {
+      "results": {
+        "title": "Outcome-driven engineering",
+        "description": "Every technical decision starts from the result you are after."
+      },
+      "architecture": {
+        "title": "Scalable architecture",
+        "description": "Foundations that can evolve without starting over."
+      },
+      "simplicity": {
+        "title": "Simplicity and efficiency",
+        "description": "Fewer moving parts, less friction and more predictable maintenance."
+      },
+      "technology": {
+        "title": "Modern technology",
+        "description": "Current tools, chosen for fit rather than hype."
+      },
+      "needs": {
+        "title": "Built for real needs",
+        "description": "We understand the problem before proposing a solution."
+      }
+    }
+  },
+  "About": {
+    "eyebrow": "About",
+    "title": "About ORUTEC",
+    "body": "ORUTEC is a technology company dedicated to building digital solutions. We bring together software engineering, system integration and automation to create tools that make processes simpler and more efficient."
+  },
+  "Cta": {
+    "title": "Shall we build something together?",
+    "description": "Tell us about your project, your needs or the challenge you want to solve.",
+    "button": "Contact us",
+    "subject": "Inquiry from the ORUTEC website",
+    "emailHint": "Or email us at {email}"
+  },
+  "Footer": {
+    "description": "Digital products, integrations and automation.",
+    "navTitle": "Navigation",
+    "solutionsTitle": "Solutions",
+    "servicesTitle": "Services",
+    "privacy": "Privacy policy",
+    "rights": "© {year} ORUTEC. All rights reserved."
+  },
+  "Privacy": {
+    "title": "Privacy policy",
+    "updated": "Last updated: December 2026.",
+    "sections": {
+      "scope": { "title": "Scope", "body": "This policy applies to the ORUTEC company website." },
+      "collected": {
+        "title": "Data we handle",
+        "body": "This site has no forms, sign-ups or analytics tools, and sets no cookies of its own. If you email us, we receive your address and the contents of your message."
+      },
+      "purpose": {
+        "title": "Purpose",
+        "body": "We use the data you email us only to reply and to follow up on your request."
+      },
+      "hosting": {
+        "title": "Hosting logs",
+        "body": "Our hosting provider may record technical data, such as IP address and browser, to keep the service secure and running."
+      },
+      "rights": {
+        "title": "Your rights",
+        "body": "To access, correct or delete your data, as provided by applicable law, write to {email}."
+      }
+    }
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "description": "The address may have changed or does not exist.",
+    "back": "Back to home"
+  },
+  "Error": {
+    "title": "Something went wrong",
+    "description": "This page could not be loaded.",
+    "retry": "Try again"
+  }
+}

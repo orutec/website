@@ -1,0 +1,24 @@
+.hero.hero {
+  padding-block: var(--or-space-7) var(--or-space-8);
+}
+
+.layout {
+  display: grid;
+  gap: var(--or-space-7);
+  align-items: center;
+}
+
+.lead {
+  max-width: 34rem;
+}
+
+@media (min-width: 64rem) {
+  .hero.hero {
+    padding-block: var(--or-space-9);
+  }
+
+  .layout {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: var(--or-space-8);
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "Metadata": {
+    "homeTitle": "ORUTEC | Soluções digitais, integrações e automação",
+    "homeDescription": "A ORUTEC desenvolve soluções digitais, sistemas e integrações que simplificam processos e impulsionam negócios.",
+    "privacyTitle": "Política de privacidade | ORUTEC",
+    "privacyDescription": "Como a ORUTEC trata os dados de quem visita o site ou entra em contato.",
+    "ogAlt": "ORUTEC: tecnologia que transforma ideias em soluções"
+  },
+  "Common": { "skipToContent": "Ir para o conteúdo" },
+  "Header": {
+    "navLabel": "Navegação principal",
+    "homeLink": "ORUTEC, página inicial",
+    "home": "Início",
+    "solutions": "Soluções",
+    "services": "Serviços",
+    "about": "Sobre",
+    "contact": "Contato",
+    "cta": "Fale conosco",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu"
+  },
+  "LanguageSwitcher": { "label": "Idioma" },
+  "Hero": {
+    "title": "Tecnologia que transforma ideias em soluções.",
+    "description": "Desenvolvemos soluções digitais, sistemas e integrações que simplificam processos e impulsionam negócios.",
+    "primary": "Conheça nossas soluções",
+    "secondary": "Fale conosco"
+  },
+  "Solutions": {
+    "eyebrow": "Soluções",
+    "title": "Um portfólio feito para crescer",
+    "description": "Estas são as áreas em que concentramos nossos produtos digitais.",
+    "categories": {
+      "saas": {
+        "title": "Aplicações SaaS",
+        "description": "Software acessado pela web, mantido e evoluído continuamente."
+      },
+      "automation": {
+        "title": "Automação de processos",
+        "description": "Fluxos que executam tarefas repetitivas com menos intervenção manual."
+      },
+      "integrations": {
+        "title": "Integrações de sistemas",
+        "description": "Dados circulando entre plataformas que antes funcionavam isoladas."
+      },
+      "tools": {
+        "title": "Ferramentas digitais",
+        "description": "Utilitários focados em resolver bem um problema específico."
+      }
+    },
+    "products": {}
+  },
+  "Services": {
+    "eyebrow": "Serviços",
+    "title": "Também construímos com você",
+    "items": {
+      "development": {
+        "title": "Desenvolvimento de software",
+        "description": "Sistemas e aplicações desenvolvidos conforme as necessidades de cada negócio."
+      },
+      "integrations": {
+        "title": "Integrações",
+        "description": "Conexão entre plataformas, APIs e sistemas para melhorar fluxos operacionais."
+      },
+      "automation": {
+        "title": "Automação",
+        "description": "Automação de tarefas e processos para reduzir trabalho manual e aumentar eficiência."
+      },
+      "consulting": {
+        "title": "Consultoria tecnológica",
+        "description": "Apoio técnico na escolha, arquitetura e evolução de soluções digitais."
+      }
+    }
+  },
+  "Principles": {
+    "title": "Como trabalhamos",
+    "items": {
+      "results": {
+        "title": "Engenharia orientada a resultados",
+        "description": "Cada decisão técnica parte do resultado que se quer alcançar."
+      },
+      "architecture": {
+        "title": "Arquitetura escalável",
+        "description": "Bases preparadas para evoluir sem precisar recomeçar do zero."
+      },
+      "simplicity": {
+        "title": "Simplicidade e eficiência",
+        "description": "Menos peças, menos atrito e manutenção mais previsível."
+      },
+      "technology": {
+        "title": "Tecnologia moderna",
+        "description": "Ferramentas atuais, escolhidas pela adequação e não pela moda."
+      },
+      "needs": {
+        "title": "Soluções para necessidades reais",
+        "description": "Começamos pelo problema antes de propor a solução."
+      }
+    }
+  },
+  "About": {
+    "eyebrow": "Sobre",
+    "title": "Sobre a ORUTEC",
+    "body": "A ORUTEC é uma empresa de tecnologia dedicada ao desenvolvimento de soluções digitais. Unimos engenharia de software, integração de sistemas e automação para criar ferramentas que tornam processos mais simples e eficientes."
+  },
+  "Cta": {
+    "title": "Vamos construir algo juntos?",
+    "description": "Conte-nos sobre seu projeto, sua necessidade ou o desafio que deseja resolver.",
+    "button": "Entre em contato",
+    "subject": "Contato pelo site da ORUTEC",
+    "emailHint": "Ou escreva para {email}"
+  },
+  "Footer": {
+    "description": "Soluções digitais, integrações e automação.",
+    "navTitle": "Navegação",
+    "solutionsTitle": "Soluções",
+    "servicesTitle": "Serviços",
+    "privacy": "Política de privacidade",
+    "rights": "© {year} ORUTEC. Todos os direitos reservados."
+  },
+  "Privacy": {
+    "title": "Política de privacidade",
+    "updated": "Última atualização: dezembro de 2026.",
+    "sections": {
+      "scope": {
+        "title": "Alcance",
+        "body": "Esta política se aplica ao site institucional da ORUTEC."
+      },
+      "collected": {
+        "title": "Dados tratados",
+        "body": "Este site não tem formulários, cadastro nem ferramentas de análise de audiência, e não grava cookies próprios. Se você nos enviar um e-mail, receberemos seu endereço e o conteúdo da mensagem."
+      },
+      "purpose": {
+        "title": "Finalidade",
+        "body": "Usamos os dados enviados por e-mail somente para responder ao seu contato e dar andamento ao que foi solicitado."
+      },
+      "hosting": {
+        "title": "Registros de hospedagem",
+        "body": "O provedor de hospedagem pode registrar dados técnicos, como endereço IP e navegador, para segurança e funcionamento do serviço."
+      },
+      "rights": {
+        "title": "Seus direitos",
+        "body": "Para consultar, corrigir ou excluir seus dados, conforme a legislação aplicável, escreva para {email}."
+      }
+    }
+  },
+  "NotFound": {
+    "title": "Página não encontrada",
+    "description": "O endereço pode ter mudado ou não existe.",
+    "back": "Voltar ao início"
+  },
+  "Error": {
+    "title": "Algo deu errado",
+    "description": "Não foi possível carregar esta página.",
+    "retry": "Tentar novamente"
+  }
+}

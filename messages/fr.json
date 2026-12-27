@@ -1,0 +1,156 @@
+{
+  "Metadata": {
+    "homeTitle": "ORUTEC | Solutions numériques, intégrations et automatisation",
+    "homeDescription": "ORUTEC conçoit des solutions numériques, des systèmes et des intégrations qui simplifient les processus et font avancer les entreprises.",
+    "privacyTitle": "Politique de confidentialité | ORUTEC",
+    "privacyDescription": "Comment ORUTEC traite les données des personnes qui visitent le site ou la contactent.",
+    "ogAlt": "ORUTEC : la technologie qui transforme les idées en solutions"
+  },
+  "Common": { "skipToContent": "Aller au contenu" },
+  "Header": {
+    "navLabel": "Navigation principale",
+    "homeLink": "ORUTEC, page d’accueil",
+    "home": "Accueil",
+    "solutions": "Solutions",
+    "services": "Services",
+    "about": "À propos",
+    "contact": "Contact",
+    "cta": "Contactez-nous",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu"
+  },
+  "LanguageSwitcher": { "label": "Langue" },
+  "Hero": {
+    "title": "La technologie qui transforme les idées en solutions.",
+    "description": "Nous développons des solutions numériques, des systèmes et des intégrations qui simplifient les processus et font avancer les entreprises.",
+    "primary": "Découvrir nos solutions",
+    "secondary": "Parlons-en"
+  },
+  "Solutions": {
+    "eyebrow": "Solutions",
+    "title": "Une offre conçue pour grandir",
+    "description": "Voici les domaines au cœur de nos produits numériques.",
+    "categories": {
+      "saas": {
+        "title": "Applications SaaS",
+        "description": "Des logiciels en ligne, maintenus et améliorés en continu."
+      },
+      "automation": {
+        "title": "Automatisation des processus",
+        "description": "Des flux qui prennent en charge les tâches répétitives."
+      },
+      "integrations": {
+        "title": "Intégration de systèmes",
+        "description": "Des données qui circulent entre des plateformes auparavant isolées."
+      },
+      "tools": {
+        "title": "Outils numériques",
+        "description": "Des utilitaires ciblés qui résolvent bien un problème précis."
+      }
+    },
+    "products": {}
+  },
+  "Services": {
+    "eyebrow": "Services",
+    "title": "Nous construisons aussi avec vous",
+    "items": {
+      "development": {
+        "title": "Développement logiciel",
+        "description": "Des systèmes et des applications adaptés aux besoins de chaque entreprise."
+      },
+      "integrations": {
+        "title": "Intégrations",
+        "description": "Relier plateformes, API et systèmes pour fluidifier les opérations."
+      },
+      "automation": {
+        "title": "Automatisation",
+        "description": "Automatiser les tâches pour réduire le travail manuel et gagner en efficacité."
+      },
+      "consulting": {
+        "title": "Conseil technologique",
+        "description": "Un appui technique pour choisir, concevoir et faire évoluer vos solutions."
+      }
+    }
+  },
+  "Principles": {
+    "title": "Notre façon de travailler",
+    "items": {
+      "results": {
+        "title": "Une ingénierie orientée résultats",
+        "description": "Chaque choix technique part du résultat recherché."
+      },
+      "architecture": {
+        "title": "Une architecture évolutive",
+        "description": "Des bases qui évoluent sans qu’il faille tout reprendre."
+      },
+      "simplicity": {
+        "title": "Simplicité et efficacité",
+        "description": "Moins de composants, moins de frictions, une maintenance plus prévisible."
+      },
+      "technology": {
+        "title": "Des technologies actuelles",
+        "description": "Des outils choisis pour leur pertinence, pas pour l’effet de mode."
+      },
+      "needs": {
+        "title": "Des réponses à de vrais besoins",
+        "description": "Nous comprenons le problème avant de proposer une solution."
+      }
+    }
+  },
+  "About": {
+    "eyebrow": "À propos",
+    "title": "À propos d’ORUTEC",
+    "body": "ORUTEC est une entreprise technologique qui développe des solutions numériques. Nous associons ingénierie logicielle, intégration de systèmes et automatisation pour créer des outils qui rendent les processus plus simples et plus efficaces."
+  },
+  "Cta": {
+    "title": "Et si nous construisions ensemble ?",
+    "description": "Parlez-nous de votre projet, de votre besoin ou du défi que vous souhaitez relever.",
+    "button": "Nous écrire",
+    "subject": "Demande depuis le site d’ORUTEC",
+    "emailHint": "Ou écrivez-nous à {email}"
+  },
+  "Footer": {
+    "description": "Solutions numériques, intégrations et automatisation.",
+    "navTitle": "Navigation",
+    "solutionsTitle": "Solutions",
+    "servicesTitle": "Services",
+    "privacy": "Politique de confidentialité",
+    "rights": "© {year} ORUTEC. Tous droits réservés."
+  },
+  "Privacy": {
+    "title": "Politique de confidentialité",
+    "updated": "Dernière mise à jour : décembre 2026.",
+    "sections": {
+      "scope": {
+        "title": "Champ d’application",
+        "body": "Cette politique s’applique au site institutionnel d’ORUTEC."
+      },
+      "collected": {
+        "title": "Données traitées",
+        "body": "Ce site ne comporte ni formulaire, ni inscription, ni outil de mesure d’audience, et ne dépose aucun cookie propre. Si vous nous écrivez, nous recevons votre adresse e-mail et le contenu de votre message."
+      },
+      "purpose": {
+        "title": "Finalité",
+        "body": "Les données envoyées par e-mail servent uniquement à vous répondre et à donner suite à votre demande."
+      },
+      "hosting": {
+        "title": "Journaux d’hébergement",
+        "body": "L’hébergeur peut enregistrer des données techniques, comme l’adresse IP et le navigateur, pour la sécurité et le fonctionnement du service."
+      },
+      "rights": {
+        "title": "Vos droits",
+        "body": "Pour consulter, rectifier ou supprimer vos données, selon la législation applicable, écrivez à {email}."
+      }
+    }
+  },
+  "NotFound": {
+    "title": "Page introuvable",
+    "description": "L’adresse a peut-être changé ou n’existe pas.",
+    "back": "Retour à l’accueil"
+  },
+  "Error": {
+    "title": "Une erreur est survenue",
+    "description": "Impossible de charger cette page.",
+    "retry": "Réessayer"
+  }
+}

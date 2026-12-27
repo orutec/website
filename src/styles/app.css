@@ -1,0 +1,15 @@
+.skip-link {
+  position: fixed;
+  top: var(--or-space-2);
+  left: var(--or-space-2);
+  z-index: var(--or-z-index-skip-link);
+  padding: var(--or-space-3) var(--or-space-4);
+  border-radius: var(--or-radius-md);
+  background: var(--or-color-navy);
+  color: var(--or-color-on-navy);
+  translate: 0 -200%;
+}
+
+.skip-link:focus {
+  translate: 0 0;
+}
