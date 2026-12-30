@@ -1,0 +1,24 @@
+services:
+  website:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: orutec-website
+
+    restart: unless-stopped
+
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      HOSTNAME: 0.0.0.0
+
+    expose:
+      - "3000"
+
+    networks:
+      - proxy
+
+networks:
+  proxy:
+    external: true
